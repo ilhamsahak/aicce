@@ -1,0 +1,77 @@
+.stats {
+    background: var(--dark-surface);
+    padding: 72px 0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.card {
+    padding: 36px 28px;
+    text-align: center;
+    border-radius: var(--radius-lg);
+}
+
+.icon {
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+}
+
+.value {
+    font-family: 'Outfit', sans-serif;
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.label {
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    opacity: 0.7;
+}
+
+.desc {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+/* Color variants */
+.purple .value {
+    color: var(--purple-600);
+}
+
+.purple .label {
+    color: var(--purple-600);
+}
+
+.orange .value {
+    color: var(--orange-400);
+}
+
+.orange .label {
+    color: var(--orange-300);
+}
+
+.teal .value {
+    color: var(--teal-400);
+}
+
+.teal .label {
+    color: var(--teal-400);
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+}
